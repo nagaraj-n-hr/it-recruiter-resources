@@ -1,6 +1,6 @@
 # IT Recruiter Resources
 
-Hi, I'm Nagaraj — a talent-acquisition professional hiring for IT roles, working in English and Tamil.
+Hi, I'm Nagaraj — a talent-acquisition professional hiring for IT roles.
 
 This is my public collection of recruiting resources and my own screening approach. My focus areas are Java full-stack and Data roles.
 
